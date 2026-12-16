@@ -19,7 +19,7 @@ Este repositorio contiene notebooks prácticos para desplegar HashiCorp Vault en
 
 ```bash
 git clone https://github.com/jm-merchan/Vault_en_Kubernetes_Webinar.git
-cd Vault_on_Kubernetes_Webinar
+cd Vault_en_Kubernetes_Webinar
 ```
 
 2. Abrir los notebooks en VS Code o Jupyter.
